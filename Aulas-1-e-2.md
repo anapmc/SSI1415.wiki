@@ -1,3 +1,4 @@
-## Cifra de ficheiro JCA/JCE
+### Cifra de ficheiro JCA/JCE
 
-## Implementação da cifra RC
+
+### Implementação da cifra RC
